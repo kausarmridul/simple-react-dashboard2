@@ -1,0 +1,27 @@
+.cards {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  .parentContainer {
+    width: 100%;
+    flex: 1;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .cards {
+    flex-direction: column !important;
+  }
+  .parentContainer {
+    height: 9rem !important;
+    flex: auto !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .cards {
+    width: 100% !important;
+    margin: 0 auto;
+  }
+}

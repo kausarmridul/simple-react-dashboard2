@@ -1,0 +1,14 @@
+.mainDash {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+  > h1 {
+    margin-bottom: 20px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .mainDash {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,56 @@
+.table {
+  > h3 {
+    margin-bottom: 20px;
+  }
+  .statusBtn {
+    span {
+      padding: 8px;
+      border-radius: 9px;
+      background: #59bfff;
+      color: white;
+    }
+    &.Approved {
+      span {
+        background: rgba(145, 254, 159, 47%) !important;
+        color: green !important;
+      }
+    }
+    &.Pending {
+      span {
+        background: #ffadad8f !important;
+        color: red !important;
+      }
+    }
+  }
+  .MuiTableRow-root.MuiTableRow-head > * {
+    font-weight: 700 !important;
+  }
+  td,
+  th {
+    border: none !important;
+  }
+  &:first-child {
+    border-radius: 0.7rem !important;
+  }
+  .details {
+    color: blue;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .table {
+    width: 170%;
+    margin-top: 2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .table {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+  }
+}

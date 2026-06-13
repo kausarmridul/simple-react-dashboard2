@@ -1,0 +1,30 @@
+.rightside {
+  display: flex;
+  flex-direction: column;
+  width: 95%;
+  gap: 20px;
+  justify-content: space-evenly;
+
+  h3 {
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .rightside {
+    justify-content: flex-start !important;
+    margin-top: 3rem !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .rightside {
+    width: 100% !important;
+    margin-top: 0 !important;
+  }
+  .rightside > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
